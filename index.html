@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+
+
+<head>
+<meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Janeth Reents | Media Design</title>
+    
+    <link rel="stylesheet" href="stylesheet.css">
+
+    <link rel="stylesheet" href="https://fonts.googleleapis.com/css2?
+    family=great+vibes&display=swap">
+
+    <link href="https://fonts.googleleapis.com/css2?
+    family=cormrant=garmond:wght500;600&display=swap"rel="stylesheet">
+
+
+</head>
+<body>
+    
+    <header>
+        <figure class="hero-image">
+        <img src="images/Hero Image.PNG" alt="Skull with pink roses">
+        
+        
+        <div class="hero-text">
+        <h1>Janeth Reents</h1>
+    <p>Media Design Student</p>
+        </div>
+        
+    
+    <figcaption>A reflection of my style</figcaption>
+    </figure>      
+
+    
+    
+    <nav>
+        <a
+        href="index.html">Home</a>
+        <a
+        href="about.html">About</a>
+        <a
+        href="gallery.html">Gallery</a>
+        <a
+        href="portfolio.html">Portfolio</a>
+        
+        <a href="Contact.html"> Contact</a>
+        
+        </nav>
+        </header>
+        
+    
+ <main> 
+    
+<section class="welcome-box"> 
+
+
+
+        <h2>Welcome To My Portfolio</h2>
+
+        <div class="rose-divider">&#10048;</div>
+        
+        <p> Hi, I'm Janeth! A Media Design student with a love for all things Creative.
+             Here you'll find digital designs and creative projects that reflect 
+             my personal style. I hope you enjoy exploring my work as much as 
+             I've enjoyed creating it!</p>
+             <a href="#featured-work" class="glass-button">Explore My Work</a>
+        
+        
+            </section>
+             <section id="featured-work" class="Featured-box">
+            
+                <h2>Featured Work</h2>
+            
+                <p>A few of my favorite projects</p>
+        </section>
+         
+        <div class="carousel-container">
+            <button class="prev">&#10094;</button>
+
+            <div class="carousel-track">
+                <img src="images/bird5.png" alt="Colorful Roadrunner" 
+                onclick="location.href='portfolio.html#roadrunner'">
+        
+                <img src="images/SugarSkullBlack.jpg" alt="SugarSkull"
+                onclick="location.href='portfolio.html#sugar-skull'">
+
+                <img src="images/FTK-cover.jpg" alt="FTK Card Game"
+                onclick="location.href='portfolio.html#ftk'">
+
+
+                <img src="images/LuminaFalls.jpg" alt="Lumina Falls"
+                onclick="location.href='portfolio.html#lumina-falls'">
+
+
+                <img src="images/magazine-cover.jpg" alt="Women's Fitness Magazine"
+                onclick="location.href='portfolio.html#Magazine'">
+
+
+                <img src="images/BBQfinallogo.jpg" alt="Roarin' Smoke Food Truck"
+                onclick="location.href='portfolio.html#bbq'">
+
+
+            </div>
+            <button class="next" aria-label="Next images">&#10095;</button>
+
+         </div>  
+        
+
+         <div class="carousel-dots">
+            <span class="dot active"></span>
+            <span class="dot"></span>
+         </div>
+        
+         </main>
+       <footer>
+        <p>&copy;2026 Janeth Reents | Media Design</p>
+       </footer>  
+    <script>
+        const pictures = document.querySelectorAll(".carousel-track img");
+        let page = 0;
+
+        function showpictures(){
+            pictures.forEach((picture, index) => 
+            {
+                picture.style.display = 
+                Math.floor(index / 3) === 
+                page ? "block" : "none";
+            });
+            document.querySelectorAll(".dot").forEach((dot,index) => {
+               dot.classList.toggle("active", index === page);
+            });
+        }
+
+        document.querySelector(".next").onclick
+        = function () {
+            page = (page + 1) % 2;
+            showpictures ();
+        };
+
+        document.querySelector(".prev").onclick
+        = function () {
+            page = (page + 1) % 2;
+            showpictures ();
+
+            };
+            showpictures ();
+
+</script>    
+
+    
+</body>
+</html>
